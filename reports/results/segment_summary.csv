@@ -1,0 +1,23 @@
+segment,value,customers,churned,churn_rate_pct
+Contract type,Month-to-month,3875,1655,42.7
+Contract type,One year,1473,166,11.3
+Contract type,Two year,1695,48,2.8
+Tenure,0-12 months,2186,1037,47.4
+Tenure,13-24 months,1024,294,28.7
+Tenure,25-48 months,1594,325,20.4
+Tenure,49-72 months,2239,213,9.5
+Internet service,DSL,2421,459,19.0
+Internet service,Fiber optic,3096,1297,41.9
+Internet service,No,1526,113,7.4
+Payment method,Bank transfer (automatic),1544,258,16.7
+Payment method,Credit card (automatic),1522,232,15.2
+Payment method,Electronic check,2365,1071,45.3
+Payment method,Mailed check,1612,308,19.1
+Tech support,No,3473,1446,41.6
+Tech support,No internet service,1526,113,7.4
+Tech support,Yes,2044,310,15.2
+Online security,No,3498,1461,41.8
+Online security,No internet service,1526,113,7.4
+Online security,Yes,2019,295,14.6
+Senior citizen,No,5901,1393,23.6
+Senior citizen,Yes,1142,476,41.7

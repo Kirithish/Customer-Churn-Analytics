@@ -1,0 +1,6 @@
+Contract,InternetService,PaymentMethod,customers,churn_rate_pct
+Month-to-month,Fiber optic,Electronic check,1307,60.4
+Month-to-month,Fiber optic,Mailed check,201,50.7
+Month-to-month,Fiber optic,Bank transfer (automatic),327,45.6
+Month-to-month,Fiber optic,Credit card (automatic),293,41.6
+Month-to-month,DSL,Electronic check,474,40.5

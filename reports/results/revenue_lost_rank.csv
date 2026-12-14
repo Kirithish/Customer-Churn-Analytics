@@ -1,0 +1,10 @@
+InternetService,Contract,monthly_revenue_lost,loss_rank
+Fiber optic,Month-to-month,100482.0,1
+DSL,Month-to-month,18367.25,2
+Fiber optic,One year,10571.95,3
+DSL,One year,3356.25,4
+Fiber optic,Two year,3246.1,5
+No,Month-to-month,1997.85,6
+DSL,Two year,805.7,7
+No,One year,190.25,8
+No,Two year,113.5,9
